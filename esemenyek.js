@@ -136,6 +136,16 @@ window.BACSKAI_ESEMENYEK = [
     foglalt: 0,
   },
    
+  // ─── 2027. JANUÁR ───
+  {
+    kepzes: "szerdai",
+    datum: "2027-01-20",
+    ido: "18:00–19:30",
+    helyszin: "Baja, képzőterem",
+    ferohely: 25,
+    foglalt: 0,
+  },
+
 ];
 
 
