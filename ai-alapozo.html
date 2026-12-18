@@ -2030,6 +2030,12 @@ document.addEventListener('DOMContentLoaded', function () {
 .sticky-cta .btn{padding:.8rem 1.3rem;white-space:nowrap;}
 @media(max-width:760px){.sticky-cta{display:flex;} body{padding-bottom:0;} .hero-cta .btn{width:100%;justify-content:center;}}
 </style>
+<style>
+.steps3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0;padding:0;}
+.steps3 li{display:flex;align-items:center;gap:.8rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);padding:1rem 1.2rem;font-weight:700;color:var(--ink);font-size:.95rem;line-height:1.35;}
+.steps3 b{flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--coral);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.9rem;}
+@media(max-width:760px){.steps3{grid-template-columns:1fr;}}
+</style>
 </head>
 <body class="page-alapozo">
 
@@ -2070,7 +2076,7 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class="info-band">
       <div class="ib"><span class="ib-label">Időtartam</span><span class="ib-value">6 óra</span></div>
       <div class="ib"><span class="ib-label">Részvételi díj</span><span class="ib-value coral">39 900 Ft</span></div>
-      <div class="ib"><span class="ib-label">Helyszín</span><span class="ib-value">Baja — hamarosan</span></div>
+      <div class="ib"><span class="ib-label">Helyszín</span><span class="ib-value">Baja, képzőterem</span></div>
     </div>
     <div class="hero-cta">
       <a href="#" class="btn btn-primary" onclick="openModal('AI Alapozó'); return false;">Jelentkezem az AI Alapozóra <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -2090,6 +2096,15 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
     <p class="ev-note">Jelentkezés után felvesszük veled a kapcsolatot.</p>
 
+  </div>
+</section>
+<section class="subpage-section" style="padding-top:0;">
+  <div class="subpage-narrow">
+    <ol class="steps3">
+      <li><b>1</b><span>Kiválasztod az időpontot</span></li>
+      <li><b>2</b><span>Kitöltöd az űrlapot (1 perc)</span></li>
+      <li><b>3</b><span>Telefonon egyeztetjük a részleteket</span></li>
+    </ol>
   </div>
 </section>
 <section class="subpage-section" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
@@ -2813,7 +2828,7 @@ bacskaiBetoltEsemenyek(function () {
 
   if (!lista.length) {
     box.innerHTML = '<div class="ev" style="justify-content:center;color:var(--text-2);">' +
-      'A következő időpontot hamarosan meghirdetjük. <a href="#" class="hirlevel-link" onclick="openHirlevel();return false;">Iratkozz fel</a>, és elsőként értesülsz.</div>';
+      'Az AI Alapozó következő időpontját hamarosan meghirdetjük. Jelentkezz a várólistára, és elsőként értesítünk.<br><a href="#" class="btn btn-primary" style="margin-top:1rem;" onclick="openModal(\'AI Alapozó\');return false;">Várólistára iratkozom <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>';
     return;
   }
 
